@@ -143,14 +143,7 @@
 
   });
 
-  /**
-   * Frequently Asked Questions Toggle
-   */
-  document.querySelectorAll('.faq-item h3, .faq-item .faq-toggle').forEach((faqItem) => {
-    faqItem.addEventListener('click', () => {
-      faqItem.parentNode.classList.toggle('faq-active');
-    });
-  });
+ 
 
   /**
    * Init swiper sliders
@@ -213,3 +206,69 @@
 
 })();
 
+
+  // zoom 
+   // Ambil semua gambar yang bisa di-zoom
+  var images = document.querySelectorAll(".zoomable");
+  var modal = document.getElementById("imageModal");
+  var modalImg = document.getElementById("imgZoom");
+  var closeBtn = document.getElementsByClassName("close")[0];
+
+  images.forEach(function(img) {
+    img.onclick = function(){
+      modal.style.display = "block";
+      modalImg.src = this.src;
+    }
+  });
+
+  // Tombol close
+  closeBtn.onclick = function() {
+    modal.style.display = "none";
+  }
+
+  // Klik luar modal = close
+  window.onclick = function(event) {
+    if (event.target == modal) {
+      modal.style.display = "none";
+    }
+  }
+
+  //  const slides = document.querySelectorAll('.hero-slider img');
+  // let index = 0;
+
+  // function showSlide(i) {
+  //   slides.forEach(slide => slide.classList.remove('active'));
+  //   slides[i].classList.add('active');
+  // }
+
+  // function nextSlide() {
+  //   index = (index + 1) % slides.length;
+  //   showSlide(index);
+  // }
+
+  // // tampil awal
+  // showSlide(index);
+
+  // // otomatis ganti tiap 5 detik
+  // setInterval(nextSlide, 3000);
+
+  // fungsi counter
+  const counters = document.querySelectorAll('.count');
+  const speed = 200; // makin kecil makin cepat
+
+  counters.forEach(counter => {
+    const animate = () => {
+      const value = +counter.getAttribute('data-target');
+      const data = +counter.innerText;
+      const increment = value / speed;
+
+      if (data < value) {
+        counter.innerText = Math.ceil(data + increment);
+        setTimeout(animate, 20);
+      } else {
+        counter.innerText = value.toLocaleString(); // format ribuan
+      }
+    };
+
+    animate();
+  });

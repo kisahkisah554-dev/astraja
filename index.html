@@ -36,15 +36,20 @@
 
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
         <!-- Uncomment the line below if you also wish to use an image logo -->
-        <img src="assets/img/Astro.png" alt="">
+        <img src="assets/img/astro-removebg-preview.png" alt="" >
       </a>
 
       <nav id="navmenu" class="navmenu">
         <ul>
-          <li><a href="#hero" class="active">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="#clients">Client</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#hero" class="active">Beranda</a></li>
+          <li><a href="about.html">Tentang</a></li>
+          <li class="dropdown"><a href="#">Layanan</a>
+           <ul>
+              <li><a href="layanan1.html">Proses Pengangkutan Sampah</a></li>
+              <li><a href="layanan2.html">Proses Pengelolan Sampah</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact">Kontak</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -56,23 +61,30 @@
 
   <main class="main">
 
-    <!-- Hero Section -->
-    <section id="hero" class="hero section dark-background">
+<!-- Hero Section -->
+<section id="hero" class="hero section dark-background">
 
-      <img src="assets/img/ass.jpeg" alt="" data-aos="fade-in">
+  <!-- Slider background -->
+  <div class="hero-slider">
+    <img src="assets/img/ass.jpeg" class="active" alt="">
+    <img src="assets/img/bg/bg2 (1).jpeg" alt="">
+    <img src="assets/img/bg/bg2 (2).jpeg" alt="">
+  </div>
 
-      <div class="container d-flex flex-column align-items-center text-center">
-        <h2 data-aos="fade-up" data-aos-delay="100">PT Astro Niaga Jaya</h2>
-        <p data-aos="fade-up" data-aos-delay="200">Profesional dalam Menjaga Kebersihan</p>
-      </div>
+  <!-- Konten di atas gambar -->
+  <div class="container d-flex flex-column align-items-center text-center">
+    <h2 data-aos="fade-up" data-aos-delay="100">PT Astro Niaga Jaya</h2>
+    <p data-aos="fade-up" data-aos-delay="200">Profesional dalam Menjaga Kebersihan</p>
+  </div>
 
-    </section><!-- /Hero Section -->
+</section>
+
+
 
 <!-- member of partner -->
- <!-- Clients Section -->
      <section>
       <div class="container section-title" data-aos="fade-up">
-        <h2>Partners</h2>
+        <h2>Partner</h2>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -80,16 +92,20 @@
         <div class="row g-0 clients-wrap">
 
           <div class="col-xl-3 col-md-4 client-logo">
-            <img src="assets/img/partner/download (1).png" class="img-fluid" alt="">
+            <img src="assets/img/partner/dlh-removebg-preview.png" class="img-fluid" alt="">
           </div><!-- End Client Item -->
 
           <div class="col-xl-3 col-md-4 client-logo">
             <img src="assets/img/partner/download.png" class="img-fluid" alt="">
-          </div><!-- End Client Item -->
+          </div>
 
           <div class="col-xl-3 col-md-4 client-logo">
             <img src="assets/img/partner/images.jpeg" class="img-fluid" alt="">
-          </div><!-- End Client Item -->
+          </div>
+
+          <div class="col-xl-3 col-md-4 client-logo">
+            <img src="assets/img/partner/partner2.jpeg" class="img-fluid" alt="">
+          </div>
 
           
 
@@ -97,13 +113,15 @@
 
       </div>
 
-    </section><!-- /Clients Section -->
+    </section> 
 <!-- end member of partner -->
     
      <!-- Clients Section -->
      <section id="clients" class="clients section">
       <div class="container section-title" data-aos="fade-up">
-        <h2>Our Clients</h2>
+        <h2>Klien</h2>
+         <p>Kami dipercaya oleh berbagai perusahaan dan instansi</p>
+      <p>Berikut adalah sebagian dari klien yang telah bekerja sama dengan PT Astro Niaga Jaya</p>
       </div>
 
       <div class="container" data-aos="fade-up" data-aos-delay="100">
@@ -197,14 +215,47 @@
 
     </section><!-- /Clients Section -->
 
+    <!-- testimoni -->
+     <!-- <section class="testimonial-section">
+  <div class="container">
+    <h2 class="testimonial-title">Testimoni Tentang Astro</h2>
+    <div class="testimonial-grid">
+
+      <div class="testimonial-box">
+        <div class="quote-mark">“</div>
+        <p>
+          Kami bekerja sama dengan PT. Astro karena layanan PT Astro tepat waktu dalam pengangkutan limbah, dan karena proses pengambilan limbahnya yang memiliki standar. Limbah kami selalu terangkut habis setiap kali ada layanan. Mereka memiliki dokumen perijinan yang lengkap.
+        </p>
+        <p class="testimonial-author"><strong>WAHYU</strong> / Operator Lab Klinik</p>
+      </div>
+
+      <div class="testimonial-box">
+        <div class="quote-mark">“</div>
+        <p>
+          Kami memilih PT Astro sebagai rekan dalam pengelolaan limbah B3 medis karena PT Astro memiliki dokumen perijinan yang lengkap dan selalu memberikan dokumen yang update. Dalam pengangkutan limbah B3 medis, PT Astro melakukan dengan baik dan tepat waktu sesuai komitmen.
+        </p>
+        <p class="testimonial-author"><strong>INDRI</strong> / Manager RS Medis</p>
+      </div>
+
+      <div class="testimonial-box">
+        <div class="quote-mark">“</div>
+        <p>
+          Kami sudah bekerja sama dengan PT Astro lebih dari 8 tahun. Kami memilih PT Astro karena perijinannya lengkap, pengangkutan limbahnya terjadwal, dan respon tindakannya cepat. Kami sangat puas akan pelayanan PT Astro.
+        </p>
+        <p class="testimonial-author"><strong>YUSUF</strong> / Direktur Operasional</p>
+      </div>
+
+    </div>
+  </div>
+</section> -->
+<!-- testimoni end -->
 
     <!-- Contact Section -->
     <section id="contact" class="contact section light-background">
 
       <!-- Section Title -->
       <div class="container section-title" data-aos="fade-up">
-        <h2>Contact</h2>
-        <p>Hubungi Kami</p>
+        <h2>Hubungi Kami</h2>
       </div><!-- End Section Title -->
 
       <div class="container" data-aos="fade" data-aos-delay="100">
@@ -215,7 +266,7 @@
             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
               <i class="bi bi-geo-alt flex-shrink-0"></i>
               <div>
-                <h3>Address</h3>
+                <h3>Alamat</h3>
                 <p>Gedung Nariba Dua , Lt. 2 Unit 209 Jl. TB. Simatupang No. 49</p>
               </div>
             </div><!-- End Info Item -->
@@ -223,7 +274,7 @@
             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
               <i class="bi bi-telephone flex-shrink-0"></i>
               <div>
-                <h3>Call Us</h3>
+                <h3>Telepon</h3>
                 <p>(021) 22072579</p>
               </div>
             </div><!-- End Info Item -->
@@ -231,13 +282,13 @@
             <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
               <i class="bi bi-envelope flex-shrink-0"></i>
               <div>
-                <h3>Email Us</h3>
+                <h3>Email</h3>
                 <p>astroniagajaya@gmail.com</p>
               </div>
             </div><!-- End Info Item -->
             <div class="floating-container">
               <!-- WhatsApp Button -->
-              <a href="https://wa.me/6281387287623" target="_blank" class="floating-btn whatsapp">
+              <a href="https://wa.me/6287771810358" target="_blank" class="floating-btn whatsapp">
                 <i class="fab fa-whatsapp"></i>
               </a>
             
@@ -275,7 +326,7 @@
                   <div class="error-message"></div>
                   <div class="sent-message">Your message has been sent. Thank you!</div>
 
-                  <button type="submit">Send Message</button>
+                  <button type="submit" Message</button>
                 </div>
 
               </div>
@@ -288,22 +339,53 @@
 
     </section><!-- /Contact Section -->
 
+   
   </main>
 
-  <footer id="footer" class="footer dark-background">
-    <div class="container">
-      <h3 class="sitename">PT Astro Niaga Jaya</h3>
-      <p>Profesional dalam Menjaga Kebersihan</p>
+  <footer id="footer" class="footer">
+  <div class="container">
+    <h3 class="sitename mt-2">PT. Astro Niaga Jaya</h3>
+    </div>
+
+    <div class="row">
+      <!-- Alamat -->
+      <div class="col-md-4">
+        <p><strong>Alamat:</strong><br>
+        Gedung Nariba Dua , Lt. 2 Unit 209 Jl. TB. Simatupang No. 49</p>
       </div>
-      <div class="container">
-        <div class="copyright">
-        </div>
-        <div class="credits">
-          
-        </div>
+    
+      <!-- Email -->
+      <div class="col-md-4">
+        <p><strong>Email:</strong><br>
+        astroniagajaya@gmail.com</p>
+      </div>
+    
+      <!-- Telp -->
+      <div class="col-md-4">
+        <p><strong>Telp:</strong><br>
+        (021) 22072579</p>
       </div>
     </div>
-  </footer>
+    
+    <div class="row mt-3">
+      <!-- Instagram kanan -->
+      <div class="col-md-12 text-center">
+        <p><strong>Instagram :</strong> @astroniagajaya</p>
+      </div>
+    </div>
+
+    <!-- Ikon Sosmed -->
+    <div class="row mt-4 text-center">
+      <div class="col">
+        <a href="#"><i class="bi bi-instagram fs-3 mx-2"></i></a>
+        <a href="astroniagajaya@gmail.com"><i class="bi bi-envelope fs-3 mx-2"></i></a>
+        <a href="https://wa.me/6281387287623"><i class="bi bi-whatsapp fs-3 mx-2"></i></a>
+      </div>
+    </div>
+
+    
+  </div>
+</footer>
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
